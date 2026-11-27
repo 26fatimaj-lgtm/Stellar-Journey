@@ -1,0 +1,169 @@
+/* ===== evolution.css : Star Evolution page ===== */
+/* Colours: background #1a1a1a | text #e8e0d0 | grey text #9a9488 | lines #3a3a36 */
+
+/* ---------- 1. Page basics ---------- */
+html body {
+  margin: 0;
+  background-color: #1a1a1a;
+  color: #e8e0d0;
+  font-family: "Courier New", monospace;
+  line-height: 1.7;
+}
+
+/* ---------- 2. Headings ---------- */
+body h1,
+body h2 {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: normal;
+  line-height: 1.2;
+  color: #e8e0d0;
+}
+
+/* ---------- 3. Header ---------- */
+header {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 48px;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+}
+
+header p {
+  margin: 10px 0 0;
+  color: #9a9488;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* ---------- 4. Navigation ---------- */
+/* nav.navbar is written on purpose: it is stronger than Bootstrap's .navbar */
+nav,
+nav.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 15px;
+  background-color: #1a1a1a !important;
+  border-top: 1px solid #3a3a36;
+  border-bottom: 1px solid #3a3a36;
+}
+
+nav.navbar > .container-fluid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 0;
+}
+
+nav a,
+nav.navbar a.navbar-brand {
+  margin: 0;
+  padding: 0;
+  color: #e8e0d0;
+  font-size: 13px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+nav a:hover,
+nav.navbar a.navbar-brand:hover {
+  color: #9a9488;
+  text-decoration: none;
+}
+
+/* ---------- 5. Main content ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Page title and the intro paragraph (before the sections) */
+main > h2 {
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+main > p {
+  color: #9a9488;
+  max-width: 800px;
+}
+
+/* ---------- 6. Images ---------- */
+img {
+  max-width: 100%;
+  height: auto;
+  filter: grayscale(100%);
+  border: 1px solid #3a3a36;
+}
+
+/* The big picture under the intro */
+main > img {
+  display: block;
+  margin: 30px 0;
+}
+
+/* ---------- 7. THE LAYOUT: title | text | picture ---------- */
+.member-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 0;
+  border-top: 1px solid #3a3a36;
+}
+
+.member-section h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 28px;
+}
+
+.member-section p {
+  flex: 2;
+  margin: 0;
+  font-size: 15px;
+}
+
+.member-section img {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* ---------- 8. Footer ---------- */
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #3a3a36;
+  color: #9a9488;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ---------- 9. Phones: stack everything in a column ---------- */
+@media (max-width: 700px) {
+  .member-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  header h1 {
+    font-size: 32px;
+  }
+
+  nav,
+  nav.navbar,
+  nav.navbar > .container-fluid {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+}

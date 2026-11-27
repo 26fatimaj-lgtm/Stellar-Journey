@@ -1,0 +1,235 @@
+/* ===== index.css : shared style (all pages that link it) + Home page ===== */
+/* Colours: background #1a1a1a | text #e8e0d0 | grey text #9a9488 | lines #3a3a36 */
+
+/* ---------- 1. Page ---------- */
+html body {
+  margin: 0;
+  background-color: #1a1a1a;
+  color: #e8e0d0;
+  font-family: "Courier New", monospace;
+  line-height: 1.7;
+}
+
+/* ---------- 2. Headings ---------- */
+body h1,
+body h2,
+body h3 {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: normal;
+  line-height: 1.2;
+  color: #e8e0d0;
+}
+
+/* ---------- 3. Header ---------- */
+header {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 48px;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+}
+
+header p {
+  margin: 10px 0 0;
+  color: #9a9488;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* ---------- 4. Navigation ---------- */
+/* nav.navbar is written on purpose: it is stronger than Bootstrap's .navbar */
+nav,
+nav.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 15px;
+  background-color: #1a1a1a !important;
+  border-top: 1px solid #3a3a36;
+  border-bottom: 1px solid #3a3a36;
+}
+
+nav.navbar > .container-fluid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 0;
+}
+
+nav a,
+nav.navbar a.navbar-brand {
+  margin: 0;
+  padding: 0;
+  color: #e8e0d0;
+  font-size: 13px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+nav a:hover,
+nav.navbar a.navbar-brand:hover {
+  color: #9a9488;
+  text-decoration: none;
+}
+
+/* ---------- 5. Main content ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Page title and intro paragraph directly inside <main> (used on the Death page) */
+main > h2 {
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+main > p {
+  color: #9a9488;
+  max-width: 800px;
+}
+
+/* ---------- 6. Images ---------- */
+img {
+  max-width: 100%;
+  height: auto;
+  filter: grayscale(100%);
+  border: 1px solid #3a3a36;
+}
+
+/* ---------- 7. Home page: hero banner ---------- */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  border-bottom: 1px solid #3a3a36;
+}
+
+.hero h2 {
+  margin: 0 0 10px;
+  font-size: 44px;
+}
+
+.hero p {
+  margin: 0 0 30px;
+  color: #9a9488;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+/* .hero .btn is written on purpose: it is stronger than Bootstrap's .btn */
+.hero .btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #e8e0d0;
+  color: #1a1a1a;
+  border: 1px solid #e8e0d0;
+  border-radius: 0;
+  font-size: 13px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hero .btn:hover {
+  background-color: transparent;
+  color: #e8e0d0;
+  border: 1px solid #e8e0d0;
+}
+
+/* ---------- 8. Home page: THE LAYOUT  title | text | picture ---------- */
+/* section.content is used only on the Home page */
+section.content {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 0;
+  border-top: 1px solid #3a3a36;
+}
+
+section.content h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 28px;
+}
+
+section.content p {
+  flex: 2;
+  margin: 0;
+  font-size: 15px;
+}
+
+section.content img {
+  flex: 3;
+  min-width: 0;
+}
+
+/* The two cards (Stellar Nebula, Protostar) */
+.card-container {
+  flex: 3;
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #3a3a36;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #9a9488;
+}
+
+/* ---------- 9. Footer ---------- */
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #3a3a36;
+  color: #9a9488;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- 10. Phones: stack everything in a column ---------- */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  nav,
+  nav.navbar,
+  nav.navbar > .container-fluid {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  section.content,
+  .card-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero h2 {
+    font-size: 30px;
+  }
+}

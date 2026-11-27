@@ -1,0 +1,52 @@
+/* ===== death.css : Stellar Death page ===== */
+/* This page also loads index.css first, which gives the colours, fonts,
+   header, navigation, footer and images. This file adds the section layout. */
+
+/* ---------- 1. THE LAYOUT: title | text | picture ---------- */
+/* .memeber-section is a spelling mistake in the HTML (Black Hole section);
+   it is included here so that section still gets the style. */
+.member-section,
+.memeber-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 0;
+  border-top: 1px solid #3a3a36;
+}
+
+.member-section h2,
+.memeber-section h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 28px;
+}
+
+.member-section p,
+.memeber-section p {
+  flex: 2;
+  margin: 0;
+  font-size: 15px;
+}
+
+.member-section img,
+.memeber-section img {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* The Planetary Nebula section has a double <p><p>, which makes an empty
+   paragraph. This hides it so it does not take space. */
+.member-section p:empty {
+  display: none;
+}
+
+/* ---------- 2. Phones: stack everything in a column ---------- */
+@media (max-width: 700px) {
+  .member-section,
+  .memeber-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
